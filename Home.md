@@ -4,7 +4,7 @@
 * Suigroup9
 
 ###Group Members:
-* Matthew Laux
+* [Matthew Laux] (https://github.com/mlaux)
 * Chidi Omenukor
 * Jeffrey Taube
 * Braden Stotmeister
