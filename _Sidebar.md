@@ -9,7 +9,7 @@
 * [Get All Card Data](https://github.com/mlaux/cs373-idb/wiki/2.-Design#get-all-card-data)
 * [Get Data for One Card](https://github.com/mlaux/cs373-idb/wiki/2.-Design#get-data-for-one-card)
 
-4. [Tools](https://github.com/mlaux/cs373-idb/wiki/3.-Tools)
+4.[Tools](https://github.com/mlaux/cs373-idb/wiki/3.-Tools)
 * [Front End](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#front-end)
 * [Back End](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#back-end)
 * [Embedded-Media Services](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#embedded-media-services)
