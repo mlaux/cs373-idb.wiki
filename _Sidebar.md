@@ -14,3 +14,7 @@
 * [Back End](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#back-end)
 * [Embedded-Media Services](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#embedded-media-services)
 * [Unit Tests](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#unit-tests)
+
+5.[Hosting](https://github.com/mlaux/cs373-idb/wiki/4.-Hosting)
+* [Overview](https://github.com/mlaux/cs373-idb/wiki/4.-Hosting#overview)
+* [Steps to set up Digital Ocean server](https://github.com/mlaux/cs373-idb/wiki/4.-Hosting#steps-to-set-up-digital-ocean-server)
