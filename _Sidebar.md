@@ -2,5 +2,4 @@
 
 2.[Introduction](https://github.com/mlaux/cs373-idb/wiki/1.-Introduction)
 * [What's the problem?](https://github.com/mlaux/cs373-idb/wiki/1.-Introduction#whats-the-problem)
-
-3. [
+* [What are the use cases?]
