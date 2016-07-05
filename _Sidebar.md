@@ -1,4 +1,4 @@
-1.[Home](https://github.com/mlaux/cs373-idb/wiki)
+1.[Home](https://github.com/mlaux/cs373-idb/wiki#its-time-to-duel)
 
 2.[Introduction](https://github.com/mlaux/cs373-idb/wiki/1.-Introduction#introduction)
 * [What's the problem?](https://github.com/mlaux/cs373-idb/wiki/1.-Introduction#whats-the-problem)
