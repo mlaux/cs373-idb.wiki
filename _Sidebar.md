@@ -13,6 +13,7 @@
 4.[Tools](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#tools)
 * [Front End](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#front-end)
 * [Back End](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#back-end)
+* [Data Scraping](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#data-scraping)
 * [Embedded-Media Services](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#embedded-media-services)
 * [Unit Tests](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#unit-tests)
 
