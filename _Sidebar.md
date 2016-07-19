@@ -27,3 +27,5 @@
 5.[Hosting](https://github.com/mlaux/cs373-idb/wiki/4.-Hosting#hosting)
 * [Overview](https://github.com/mlaux/cs373-idb/wiki/4.-Hosting#overview)
 * [Steps to set up Digital Ocean server](https://github.com/mlaux/cs373-idb/wiki/4.-Hosting#steps-to-set-up-digital-ocean-server)
+
+6.[User Stories](https://github.com/mlaux/cs373-idb/wiki/5.-User-Stories#story---story--score)
