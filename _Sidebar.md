@@ -9,6 +9,7 @@
 * [RESTful API](https://github.com/mlaux/cs373-idb/wiki/2.-Design#restful-api)
 * [Get All Card Data](https://github.com/mlaux/cs373-idb/wiki/2.-Design#get-all-card-data)
 * [Get Data for One Card](https://github.com/mlaux/cs373-idb/wiki/2.-Design#get-data-for-one-card)
+* [UML-Diagram](https://github.com/mlaux/cs373-idb/wiki/2.-Design#uml-diagram)
 * [PostgreSQL](https://github.com/mlaux/cs373-idb/wiki/2.-Design#postgresql)
 * [Search Box](https://github.com/mlaux/cs373-idb/wiki/2.-Design#search-box)
 
