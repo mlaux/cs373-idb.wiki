@@ -9,6 +9,8 @@
 * [RESTful API](https://github.com/mlaux/cs373-idb/wiki/2.-Design#restful-api)
 * [Get All Card Data](https://github.com/mlaux/cs373-idb/wiki/2.-Design#get-all-card-data)
 * [Get Data for One Card](https://github.com/mlaux/cs373-idb/wiki/2.-Design#get-data-for-one-card)
+* [PostgreSQL](https://github.com/mlaux/cs373-idb/wiki/2.-Design#postgresql)
+* [Search Box](https://github.com/mlaux/cs373-idb/wiki/2.-Design#search-box)
 
 4.[Tools](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#tools)
 * [Front End](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#front-end)
@@ -16,8 +18,6 @@
 * [Visualization](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#visualization-of-group-1s-api)
 * [Continuous Integration](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#continuous-integration-git-statistics)
 * [Back End](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#back-end)
-* [PostgreSQL](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#postgresql)
-* [Search Box](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#search-box)
 * [Sorting Method](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#sorting-method-for-tables)
 * [Data Scraping](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#data-scraping)
 * [Embedded-Media Services](https://github.com/mlaux/cs373-idb/wiki/3.-Tools#embedded-media-services)
